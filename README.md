@@ -1,12 +1,13 @@
 ### About
 
-👋 Hi, I’m Dani, AI Solutions Analyst focused on turning data and LLMs into practical business tools
+👋 Hi, I'm Dani. I lead AI adoption and governance, and I build the agents and automations behind it
 
 🎓 Postgraduate in Data Science & Analytics @ MTU Cork, now studying the legal, social and ethical implications of AI at TUS
 
 📊 Background in business, design, and data analytics
 
 🚀 I build projects that:
+
 - put LLMs to work on real business questions
 - are tested for reliability before they go live
 - turn data into decisions people can act on
